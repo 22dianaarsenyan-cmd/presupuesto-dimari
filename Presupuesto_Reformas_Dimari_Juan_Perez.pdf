@@ -1,0 +1,77 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2226 >>
+stream
+0.14 0.19 0.31 rg 40 760 120 50 re f
+BT /F1 16 Tf 52 790 Td (DIMARI) Tj ET
+BT /F1 10 Tf 51 772 Td (REFORMAS) Tj ET
+BT /F1 26 Tf 180 800 Td (PRESUPUESTO) Tj ET
+BT /F1 14 Tf 180 778 Td (Reformas Dimari) Tj ET
+BT /F1 11 Tf 180 760 Td (Fecha: 14/02/2026) Tj ET
+0.92 0.94 0.98 rg 40 690 250 60 re f
+0.14 0.19 0.31 RG 1 w 40 690 250 60 re S
+BT /F1 12 Tf 50 732 Td (Datos empresa) Tj ET
+BT /F1 10 Tf 50 716 Td (Reformas Dimari) Tj ET
+BT /F1 10 Tf 50 702 Td (Telefono: 656 516 180) Tj ET
+BT /F1 10 Tf 50 688 Td (Web: https://reformasdimari.com) Tj ET
+BT /F1 10 Tf 50 674 Td (Direccion: Barcelona) Tj ET
+0.95 0.95 0.95 rg 320 690 235 60 re f
+0.14 0.19 0.31 RG 1 w 320 690 235 60 re S
+BT /F1 12 Tf 330 732 Td (Cliente) Tj ET
+BT /F1 10 Tf 330 716 Td (Juan Perez) Tj ET
+BT /F1 10 Tf 330 702 Td (Calle Ejemplo 123, Barcelona) Tj ET
+BT /F1 10 Tf 330 688 Td (Telefono: 600000000) Tj ET
+0.14 0.19 0.31 rg 40 620 515 24 re f
+BT /F1 11 Tf 52 627 Td (Concepto) Tj ET
+BT /F1 11 Tf 470 627 Td (Importe) Tj ET
+0 0 0 RG 0.6 w 40 588 515 24 re S
+BT /F1 10 Tf 52 596 Td (- Reforma de bano completa) Tj ET
+0 0 0 RG 0.6 w 40 564 515 24 re S
+BT /F1 10 Tf 52 572 Td (- Alicatado paredes y suelo) Tj ET
+0 0 0 RG 0.6 w 40 540 515 24 re S
+BT /F1 10 Tf 52 548 Td (- Instalacion fontaneria) Tj ET
+0 0 0 RG 0.6 w 40 516 515 24 re S
+BT /F1 10 Tf 52 524 Td (- Instalacion electricidad) Tj ET
+0 0 0 RG 0.6 w 40 492 515 24 re S
+BT /F1 10 Tf 52 500 Td (- Colocacion plato de ducha y sanitarios) Tj ET
+0.94 0.94 0.94 rg 320 430 235 90 re f
+0 0 0 RG 1 w 320 430 235 90 re S
+BT /F1 11 Tf 332 500 Td (Base imponible: 4,500.00 EUR) Tj ET
+BT /F1 11 Tf 332 482 Td (IVA \(21%\): 945.00 EUR) Tj ET
+BT /F1 13 Tf 332 460 Td (TOTAL: 5,445.00 EUR) Tj ET
+BT /F1 11 Tf 40 400 Td (Condiciones:) Tj ET
+BT /F1 10 Tf 40 384 Td (- Validez del presupuesto: 30 dias.) Tj ET
+BT /F1 10 Tf 40 370 Td (- Forma de pago: 40% inicio, 40% durante obra, 20% final.) Tj ET
+BT /F1 10 Tf 40 356 Td (- Plazo estimado de ejecucion: 10-12 dias laborables.) Tj ET
+BT /F1 11 Tf 40 290 Td (Firma cliente:) Tj ET
+0 0 0 RG 1 w 130 285 m 300 285 l S
+BT /F1 11 Tf 350 290 Td (Firma Reformas Dimari:) Tj ET
+0 0 0 RG 1 w 470 285 m 550 285 l S
+BT /F1 10 Tf 40 40 Td (Gracias por confiar en Reformas Dimari.) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2589
+%%EOF
